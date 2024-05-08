@@ -2,7 +2,7 @@
 An explanation of various map elements, and their role in the game
 
 Points of Interest represent any predetermined location on the map and includes
-   * Objectives ([[Bases|/Points-Of-Interest/bases]], Headquarters, Airports, Checkpoints, and Radio Towers)
+   * Objectives ([Bases](bases), Headquarters, Airports, Checkpoints, and Radio Towers)
    * Towns (villages, regional capitals, and the capital)
    * Businesses
    * The Factory
