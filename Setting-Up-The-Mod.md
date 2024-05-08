@@ -49,7 +49,8 @@ This guide assumes you're going to be playing Arma 3 (the client) on the same co
 12. Once you connect and, in the mission, log in as an admin, open the ESC menu, and click OPTIONS/ADDON OPTIONS and make sure your under "SERVER." In this menu quickly go through each page and make sure no options have "Overwrite Mission" enabled. Certain settings may have unintended effects on the game play. Optionally save the settings as a preset, then apply them to server, and restart the server if warned to. You can now properly play the mod, Enjoy!
 
 >In order to have other people to be able to join your server, you will either need to port forward the port set in the Profile/Port setting. There are guides on how to port forward essentially every router to ever exist. Alternatively, if port forwarding isn't an option, you can use a tool such as Hamachi to set up a private VPN and bypass your router. (Note: Using a service such as Hamachi may violate your ISP contract and should only be used with people you absolutely trust, as it presents an existential vulnerability to your home network while active.) You can find guides online on how to use Hamachi with Arma 3.
-***
+
+## Other Important Information
 
 **ONE LAST IMPORTANT NOTE** If you choose not to launch the game via autoinit, most likely to manually set the parameters in the lobby. There is a bug where the mission will fail to load if there is a player logged in as an admin while the mission initializes. To work around this you must
 
