@@ -1,7 +1,7 @@
 _An explanation of various map elements, and their role in the game_
 
 Points of Interest represent any predetermined location on the map and includes
-   * Objectives ([Bases](#bases), Headquarters, Airports, Checkpoints, and Radio Towers)
+   * Objectives ([Bases](#bases), Checkpoints, and Radio Towers)
    * Towns (villages, regional capitals, and the capital)
    * Businesses
    * The Factory
@@ -53,6 +53,9 @@ The NATO HQ is very similar to most other bases, except that once captured the g
 
 **FUEL DEPOT**
 Every map has a base known as the "FUEL DEPOT", once captured this base allows players to trade in their useless horde of chem-lights for explosives. Additionally, capturing the base will permanently lower the price of fuel on the island, and give a discount on all civilian vehicles.
+
+## Checkpoints
+At game start a large list of checkpoints are set to generate at various locations. These are armed with heavy machine guns and can be distinguished by the large sandbags and warning signs surrounding them. If a player gets within a certain radius of a checkpoint, they will be instructed to approach it. Should the player fail to do this (Most likely by from to run away), they will be set as wanted. Alternatively, once a player gets close enough, either on foot or in a vehicle, they will be searched, and if contraband is found they will once again be set as wanted.
 
 ## Radio Towers
 Spread across each map are a number of radio towers controlled by NATO. Identifiable by their radio tower icon, these tend to only be defended by small recon squads, making them a good first target. Certain radio towers will have a "broadcasting" target, viewable by clicking on them in map info mode, while controlled by NATO they will rapidly increase the stability of the targeted town. However, all radio towers, once owned by GUER, will slowly decrease the stability of all NATO owned towns in a large radius, or slowly increase the stability of GUER owned towns in the same radius. There is no battle necessary to capture radio towers, just the requirement to kill all nearby NATO.
