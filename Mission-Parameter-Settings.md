@@ -1,5 +1,4 @@
 # Mission Parameter File Example
-
     class Missions {
         class Mission_deadsotrhsaltis_altis {
             template = "deadsotrhsaltis.altis";
