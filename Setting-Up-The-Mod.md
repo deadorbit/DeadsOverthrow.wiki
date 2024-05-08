@@ -14,10 +14,11 @@ The only things you need to set up a server for the mission are
 
 
 ## Steps to set up a Dead's Overthrow server
-(This assumes you don't want to use the same directory for your server and for your client mods, which is what's recommended)
 1. Log in to your steam account (FASTER is entirely open source if you don't trust it, so you can examine every line of code yourself)
 
 2. Select the "Mods" page in the top left, then either press the first "Add Steam Mod" button and add every mod you plan on using individually. Alternatively, you can use the Arma launcher to export the list of mods as an HTML file, and click the third "Import From Arma 3 Launcher File" (or use the file provided earlier). The files should show up as 0 Bytes large. Click "Check For Updates", and then "Update All." This will download all the steam workshop mods you added, so prepare for a large download.
 >Alternatively you can turn on "Show Hidden Folders" and import your client mods for the server to use, so you only need one copy of each mod. They should start with an @ symbol and be located in Arma3 game directory.
 
 3. Go back to the Main/Updater page, make sure to tick any Arma 3 cDLC you plan on using (the files needed for the server are different from the version clients use.) Then click "Update", this will download all the dlc the server needs.
+
+In order to have other people to be able to join your server, you will either need to port forward the port set in the Profile/Port setting. There are guides on how to port forward essentially every router to ever exist. Alternatively, if port forwarding isn't an option, you can use a tool such as Hamachi to set up a private VPN and bypass your router. (Note: Using a service such as Hamachi may violate your ISP contract and should only be used with people you absolutely trust, as it presents an existential vulnerability to your home network while active.)
