@@ -1,4 +1,3 @@
-# How to Properly Set Up Dead's Overthrow
 While it is entirely possible to play the mod locally in ARMA 3, there is a large flaw that may heavily detract from the play experience:
 >Arma3's spawning, AI calculations, and garbage collection algorithms run thousands of times slower on a client than on a server instance, because these are used constantly in Overthrow (due to poor programming decisions), the performance while running the scenario on the client will most likely be less than desirable. Running it on server, on the exact same computer, will always give SIGNIFICANTLY better performance.
 
