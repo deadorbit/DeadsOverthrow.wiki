@@ -6,4 +6,4 @@ Dead's Overthrow is fork of Gearheart's Martial Law which itself was a fork of t
 The mod hopes to focus on slower, economic gameplay, and includes a wide variety of features and changes to make this a reailty.
 
 ## Wiki Table of Contents:
-* How to properly set up and play Dead's Overthrow
+* [How to Properly Set Up and Play Dead's Overthrow](https://github.com/deadorbit/DeadsOverthrow/wiki/Setting-Up-The-Mod)
