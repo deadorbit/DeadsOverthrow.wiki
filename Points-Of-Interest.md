@@ -17,7 +17,7 @@ It is important to note that this category does not contain generated locations 
 ## Objectives
 Objectives are any NATO controlled locations and recognized on the map by either a NATO flag or a Radio Tower icon. All objectives have a radius in which GUER who get too close will be set wanted, this area is indicated by a dashed red circle.
 
-### Bases
+### Bases[bases]
 Bases make up the bulk of NATO assets and are the primary source of power for NATO on the map. When clicked on the map in info mode it will show the name of the base, and its "defensive score." 
 
 **DEFENSIVE SCORE**
