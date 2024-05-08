@@ -30,3 +30,7 @@ All troops spawned at a base will be "Garrison" type units, usually armed with D
 **UNIT SPAWNING**
 
 All dynamically created NATO units originate from an owned base. When NATO spends resources to reinforce a town with police units, or send a patrol, they will spawn at the nearest base. (Assuming it is within virtualization distance.) When a battle is started, NATO units participating in the battle will either spawn at the base itself, or in some special cases, in-between the vector of base and the battle. When spawning units for a battle the closer a base is, the higher its preference for having units spawned at it.
+
+**CAPTURING**
+
+Players are able to capture bases by starting a battle at the flag pole in the center of each base. To be able to start a battle there must not be a NATO unit within a given radius around the base. Battles for bases are similar to battles for towns. Once captured bases have a special list of buildings which can be built at them.
