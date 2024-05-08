@@ -44,17 +44,16 @@ Bases can spawn various missions for players at random. These missions include s
 
 At game start, random bases are assigned officer units from a pool, killing them will temporarily lower the number of resources the NATO AI gets per turn. However, if threatened they will attempt to flee to the NATO HQ.
 
-**HEADQUARTERS**
-
-The NATO HQ is very similar to most other bases, except that once captured the game is considered "Won" (currently an arbitrary definition). As such the HQ has the highest defenses of all bases, and attempting to capture it will trigger the fiercest response from NATO. The HQ is identified by a star icon and sports the largest wanted zone of all objectives. Additionally, the HQ is where NATO fixed winged aircraft are spawned from.
-
 **AIRPORTS**
 
-Airports act as centers of power for NATO, and as such are significantly more protected than normal bases. They are also surrounded by a "No Fly Zone" which if entered in an aircraft, will set the player wanted and have them targeted by AA defenses. Capturing an airport allows the player to purchase civilian aircraft similar to how car dealerships work. These will not set the player wanted as long as they don't enter a "No Fly Zone".
+Airports act as centers of power for NATO, and as such are significantly more protected than normal bases. They are also surrounded by a "No Fly Zone" which if entered in an aircraft, will set the player wanted and have them targeted by AA defenses. Capturing an airport allows the player to purchase civilian aircraft similar to how car dealerships work. These will not set the player wanted as long as they don't enter a "No Fly Zone". Airports also allow for some special buildings to be constructed.
 
 **HEADQUARTERS**
 
 The NATO HQ is very similar to most other bases, except that once captured the game is considered "Won" (currently an arbitrary definition). As such the HQ has the highest defenses of all bases, and attempting to capture it will trigger the fiercest response from NATO. In most maps the HQ is also an airport. The HQ is identified by a star icon and sports the largest wanted zone of all objectives. Additionally, the HQ is where NATO fixed winged aircraft are spawned from.
 
 **FUEL DEPOT**
-Every map has a base known as the "FUEL DEPOT", once captured this base allows players to trade in their useless horde of chem-lights for explosives. Additionally, capturing the base will permanently lower the price of fuel on the island, and give a discount on all civilian vehicles purchased
+Every map has a base known as the "FUEL DEPOT", once captured this base allows players to trade in their useless horde of chem-lights for explosives. Additionally, capturing the base will permanently lower the price of fuel on the island, and give a discount on all civilian vehicles.
+
+### Radio Towers
+Spread across each map are a number of radio towers controlled by NATO. Identifiable by their radio tower icon, these tend to only be defended by small recon squads, making them a good first target. Certain radio towers will have a "broadcasting" target, viewable by clicking on them in map info mode, while controlled by NATO they will rapidly increase the stability of the targeted town. However, all radio towers, once owned by GUER, will slowly decrease the stability of all NATO owned towns in a large radius, or slowly increase the stability of GUER owned towns in the same radius. There is no battle necessary to capture radio towers, just the requirement to kill all nearby NATO.
