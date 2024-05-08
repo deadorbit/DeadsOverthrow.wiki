@@ -7,10 +7,9 @@ Points of Interest represent any predetermined location on the map and includes
    * Misc (Ports and Docks)
 
 It is important to note that this category does not contain generated locations such as
-   * FOBs
+   * NATO and GUER FOBs
    * Camps
    * Gang bases
-   * (Player) Bases
    * Stores
 
 ## Objectives
@@ -33,4 +32,4 @@ All dynamically created NATO units originate from an owned base. When NATO spend
 
 **CAPTURING**
 
-Players are able to capture bases by starting a battle at the flag pole in the center of each base. To be able to start a battle there must not be a NATO unit within a given radius around the base. Battles for bases are similar to battles for towns. Once captured bases have a special list of buildings which can be built at them.
+Players are able to capture bases by starting a battle at the flagpole in the center of each base. To be able to start a battle there must not be a NATO unit within a given radius around the base. Battles for bases are similar to battles for towns. Once captured bases have a different list of buildings which can be built at them, different from towns and GUER FOBS.
