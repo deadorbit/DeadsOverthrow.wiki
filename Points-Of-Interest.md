@@ -32,4 +32,20 @@ All dynamically created NATO units originate from an owned base. When NATO spend
 
 **CAPTURING**
 
-Players are able to capture bases by starting a battle at the flagpole in the center of each base. To be able to start a battle there must not be a NATO unit within a given radius around the base. Battles for bases are similar to battles for towns. Once captured bases have a different list of buildings which can be built at them, different from towns and GUER FOBS.
+Players are able to capture bases by starting a battle at the flagpole in the center of each base. To be able to start a battle there must not be a NATO unit within a given radius around the base. Battles for bases are similar to battles for towns. Once captured bases have a different list of buildings which can be built at them, different from towns and GUER FOBS. Bases also have an ammo net in the middle of them, that will have random stacks of BLUFOR weapons and ammo for those weapons, as well as a NATO Laptop, random amounts of NATO Vehicle Parts, and other military gear. The NATO ammo net will not respawn once interacted with and will instead be treated as a player owned ammo net.
+
+**MISSIONS**
+
+Bases can spawn various missions for players at random. These missions include sending a convoy from one base to another, or having a deserter transported to a base.
+
+**HEADQUARTERS**
+
+The NATO HQ is very similar to most other bases, except that once captured the game is considered "Won" (currently an arbitrary definition). As such the HQ has the highest defenses of all bases, and attempting to capture it will trigger the fiercest response from NATO. The HQ is identified by a star icon and sports the largest wanted zone of all objectives. Additionally, the HQ is where NATO fixed winged aircraft are spawned from.
+
+**AIRPORTS**
+
+Airports act as centers of power for NATO, and as such are significantly more protected than normal bases. They are also surrounded by a "No Fly Zone" which if entered in an aircraft, will set the player wanted and have them targeted by AA defenses.
+
+**HEADQUARTERS**
+
+The NATO HQ is very similar to most other bases, except that once captured the game is considered "Won" (currently an arbitrary definition). As such the HQ has the highest defenses of all bases, and attempting to capture it will trigger the fiercest response from NATO. In most maps the HQ is also an airport. The HQ is identified by a star icon and sports the largest wanted zone of all objectives. Additionally, the HQ is where NATO fixed winged aircraft are spawned from.
