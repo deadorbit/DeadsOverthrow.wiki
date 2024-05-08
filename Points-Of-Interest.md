@@ -54,5 +54,5 @@ The NATO HQ is very similar to most other bases, except that once captured the g
 **FUEL DEPOT**
 Every map has a base known as the "FUEL DEPOT", once captured this base allows players to trade in their useless horde of chem-lights for explosives. Additionally, capturing the base will permanently lower the price of fuel on the island, and give a discount on all civilian vehicles.
 
-### Radio Towers
+## Radio Towers
 Spread across each map are a number of radio towers controlled by NATO. Identifiable by their radio tower icon, these tend to only be defended by small recon squads, making them a good first target. Certain radio towers will have a "broadcasting" target, viewable by clicking on them in map info mode, while controlled by NATO they will rapidly increase the stability of the targeted town. However, all radio towers, once owned by GUER, will slowly decrease the stability of all NATO owned towns in a large radius, or slowly increase the stability of GUER owned towns in the same radius. There is no battle necessary to capture radio towers, just the requirement to kill all nearby NATO.
