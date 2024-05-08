@@ -13,7 +13,7 @@ The only things you need to set up a server for the mission are
 * The steam links of all the mods you wish to install [here is a handy file you can use instead](https://drive.google.com/file/d/17qqq_r4Kfb8OQ25qG_QKGgh2FiNTI0P9/view?usp=sharing)
 
 
-## Steps to properly set up a Dead's Overthrow server
+## Steps to set up a Dead's Overthrow server
 (This assumes you don't want to use the same directory for your server and for your client mods, which is what's recommended)
 1. Log in to your steam account (FASTER is entirely open source if you don't trust it, so you can examine every line of code yourself)
 
