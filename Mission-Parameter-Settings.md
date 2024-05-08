@@ -33,6 +33,11 @@ Accepted Values = [0 (yes), 1 (no)]
 **NOTE:** loading a game will overwrite certain settings with the settings used when that game was started. Changing settings in new game option menu will also overwrite the values set in the mission parameters.
 
 ## ot_start_difficulty
+Sets the difficulty for the same when creating a new game via autoload. Difficulty effects taxes in shops, NATO units skill and accuracy, fast travel cost, NATO AI resources and aggressiveness, and more.
+
+Description: "Game difficulty (Only with autoload)"
+
+Accepted Values = [0 (easy),1 (normal), 2 (hard)]
 
 ## ot_start_fasttravel
 
