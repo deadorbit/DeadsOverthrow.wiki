@@ -58,4 +58,4 @@ This guide assumes you're going to be playing Arma 3 (the client) on the same co
 2. Make sure every player is logged out of being an admin, then start the mission
 3. After the mission has finished loading, you can now free log in and out of being an admin, until the next time the mission needs to be initiated.
 
-Here is where you can find the [Mission Parameter File]() 
+Here is where you can find the [Mission Parameter File](https://github.com/deadorbit/DeadsOverthrow/wiki/Mission-Parameter-Settings) 
