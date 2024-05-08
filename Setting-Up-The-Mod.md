@@ -14,11 +14,24 @@ The only things you need to set up a server for the mission are
 
 
 ## Steps to set up a Dead's Overthrow server
-1. Log in to your steam account (FASTER is entirely open source if you don't trust it, so you can examine every line of code yourself)
+1. Log in to your steam account (FASTER is entirely open source if you don't trust it, so you can examine every line of code yourself). Create a server profile by clicking the + in the middle left panel, name it whatever you'd like.
 
 2. Select the "Mods" page in the top left, then either press the first "Add Steam Mod" button and add every mod you plan on using individually. Alternatively, you can use the Arma launcher to export the list of mods as an HTML file, and click the third "Import From Arma 3 Launcher File" (or use the file provided earlier). The files should show up as 0 Bytes large. Click "Check For Updates", and then "Update All." This will download all the steam workshop mods you added, so prepare for a large download.
 >Alternatively you can turn on "Show Hidden Folders" and import your client mods for the server to use, so you only need one copy of each mod. They should start with an @ symbol and be located in Arma3 game directory.
 
 3. Go back to the Main/Updater page, make sure to tick any Arma 3 cDLC you plan on using (the files needed for the server are different from the version clients use.) Then click "Update", this will download all the dlc the server needs.
+
+4. Once the mods are finished downloading, go back to the "Deployment" page (beneath the Mods button), In the top right click "Deploy All."
+
+5. Now click on the name of the server profile you made earlier. Select "Server + Client" for all the mods, this will require that all players joining also need these mods. Click the "DLCs" drop down menu, select the DLCs you downloaded.
+
+6. Minimize FASTER and get the deadsothrhs[map].[map] file ready. (should actually be a folder. Ex. deadsotrhsaltis.altis) Go to your Arma 3 game install directory and go to MPMissions. Copy and paste the mission folder into this directory. Maximize FASTER and click the "Missions" tab, next to "Profile" which should currently be selected. Click the refresh icon, and if everything is set up correctly so far, the name of the mission folder you just copy-paste should appear. Check the box next to the folder name. Make sure "difficulty" is set to "Custom", check "Persistent Battlefield" and then "AutoInit."
+
+7. **This part is very important** It involves setting the parameters for the mission, some of these can interact with the mission in unexpected ways, so it is important to properly understand what they do. Most of them are up to personal preference and are self explanatory, however,
+    * Make sure "Reduced Damage" is disabled, this can have weird effects with ACE Medical, and how the mod modifies certain medical values.
+    * Make sure "Multiple Saves" is disabled, the mod uses its own saving feature.
+    * It is recommended to disable Map Content Enemy, as the mod has its own feature for showing enemies on the map in a more balanced way.
+    * Make sure "Forced Difficulty" is set to "Custom"
+    * **This is the most important part** For AI Skill and AI Precision, these values should be set very low. The reason is these values get **ADDED** onto the values assigned by ASRAI. Ex. the mod may give a basic solider a skill and accuracy value of 0.35, setting AI precision to 0.5 would result in a accuracy of 0.85, which is near perfect, and may give the AI the appearance of being "laser accurate"
 
 In order to have other people to be able to join your server, you will either need to port forward the port set in the Profile/Port setting. There are guides on how to port forward essentially every router to ever exist. Alternatively, if port forwarding isn't an option, you can use a tool such as Hamachi to set up a private VPN and bypass your router. (Note: Using a service such as Hamachi may violate your ISP contract and should only be used with people you absolutely trust, as it presents an existential vulnerability to your home network while active.) You can find guides online on how to use Hamachi with Arma 3.
