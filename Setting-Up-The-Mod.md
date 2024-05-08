@@ -4,6 +4,8 @@ While it is entirely possible to play the mod locally in ARMA 3, there is a larg
 
 **Running the mod on a server, and connecting to it as a client, even in single-player, is almost essential to get a playable frame-rate. NOTE: The following guide assumes you are using Windows**
 
+>If you already know how to set up an ARMA 3 server, feel free to skip to the bottom for some additional info that may be useful.
+
 Luckily, setting up this mission, or any mission in fact, is not that hard to do. To emphasis the point, running the mod locally on my high-end gaming PC will frequently drop to ~20fps just by driving around, and even enter the single digits in the major towns. However, when playing the mod with a friend who was hosting the server on his low-mid range gaming PC (and playing on the same computer) neither of us reported any noticeable frame rate drops during our 8+ hours of play! 
 
 By using a server management tool, my personal recommendation is [FASTER](https://github.com/Foxlider/FASTER/releases), the process is almost painless, and can be done without needing to manually use the Steam Terminal, or an extra directory, in case disk space is limited.
@@ -14,7 +16,11 @@ The only things you need to set up a server for the mission are
 
 
 ## Steps to set up a Dead's Overthrow server
-This guide assumes you're going to be playing Arma 3 (the client) on the same computer you plan on running the server
+This guide assumes you're going to be playing Arma 3 (the client) on the same computer you plan on running the server.
+
+The only things you need to set up a server for the mission are
+* A copy of the deadsotrhs.[map] file (which can be obtained from this GitHub, or the google drive in the mod page description
+* The steam links of all the mods you wish to install [here is a handy file you can use instead](https://drive.google.com/file/d/17qqq_r4Kfb8OQ25qG_QKGgh2FiNTI0P9/view?usp=sharing)
 
 1. Log in to your steam account (FASTER is entirely open source if you don't trust it, so you can examine every line of code yourself). Create a server profile by clicking the + in the middle left panel, name it whatever you'd like.
 
@@ -48,3 +54,12 @@ This guide assumes you're going to be playing Arma 3 (the client) on the same co
 12. Once you connect and, in the mission, log in as an admin, open the ESC menu, and click OPTIONS/ADDON OPTIONS and make sure your under "SERVER." In this menu quickly go through each page and make sure no options have "Overwrite Mission" enabled. Certain settings may have unintended effects on the game play. Optionally save the settings as a preset, then apply them to server, and restart the server if warned to. You can now properly play the mod, Enjoy!
 
 >In order to have other people to be able to join your server, you will either need to port forward the port set in the Profile/Port setting. There are guides on how to port forward essentially every router to ever exist. Alternatively, if port forwarding isn't an option, you can use a tool such as Hamachi to set up a private VPN and bypass your router. (Note: Using a service such as Hamachi may violate your ISP contract and should only be used with people you absolutely trust, as it presents an existential vulnerability to your home network while active.) You can find guides online on how to use Hamachi with Arma 3.
+***
+
+**ONE LAST IMPORTANT NOTE** If you choose not to launch the game via autoinit, most likely to manually set the parameters in the lobby. There is a bug where the mission will fail to load if there is a player logged in as an admin while the mission initializes. To work around this you must
+
+1. Join the lobby, log in as an admin like normal, set the parameters like normal
+2. Make sure every player is logged out of being an admin, then start the mission
+3. After the mission has finished loading, you can now free log in and out of being an admin, until the next time the mission needs to be initiated.
+
+Here is where you can find the [Mission Parameter File]() 
