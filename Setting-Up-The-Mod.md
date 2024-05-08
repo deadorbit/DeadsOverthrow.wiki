@@ -18,10 +18,6 @@ The only things you need to set up a server for the mission are
 ## Steps to set up a Dead's Overthrow server
 This guide assumes you're going to be playing Arma 3 (the client) on the same computer you plan on running the server.
 
-The only things you need to set up a server for the mission are
-* A copy of the deadsotrhs.[map] file (which can be obtained from this GitHub, or the google drive in the mod page description
-* The steam links of all the mods you wish to install [here is a handy file you can use instead](https://drive.google.com/file/d/17qqq_r4Kfb8OQ25qG_QKGgh2FiNTI0P9/view?usp=sharing)
-
 1. Log in to your steam account (FASTER is entirely open source if you don't trust it, so you can examine every line of code yourself). Create a server profile by clicking the + in the middle left panel, name it whatever you'd like.
 
 2. Select the "Mods" page in the top left, then either press the first "Add Steam Mod" button and add every mod you plan on using individually. Alternatively, you can use the ARMA 3 launcher to export the list of mods as an HTML file, and click the third "Import From Arma 3 Launcher File" (or use the file provided earlier). The files should show up as 0 Bytes large. Click "Check For Updates", and then "Update All." This will download all the steam workshop mods you added, so prepare for a large download.
