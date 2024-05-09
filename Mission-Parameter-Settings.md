@@ -26,7 +26,7 @@
 >These settings are identical to the ones found in the Start Game UI, in fact changing those settings will overwrite the mission parameter file where appropriate.
 
 ## ot_start_autoload
-Controls whether or not a new game will be started automatically, skipping over the main menu. If enabled and there is no current persistent save on the server profile, a new game will be started using the other parameter settings. If set as 0, the main menu will be shown to the "bigboss" player as normal.
+Controls whether or not a new game will be started automatically, skipping over the main menu. If enabled and there is no current persistent save on the server profile, a new game will be started using the other parameter settings. If set to 1, the main menu will be shown to the "bigboss" player as normal.
 
 >Description: "Autoload a save or start a new game"
 
@@ -124,4 +124,38 @@ Controls whether tutorial is completable or not for the first-time players join 
 
 >Default Value = 1
 
+## ot_showenemygroup
+Shows BLUFOR and OPFOR squad positions on the map, designed to be a "fairer" implementation of show enemy units in the base ARMA 3 settings. This only shows the last known location of the squad, as a NATO infantry symbol on the map. If the enemy is not in direct line of sight of a GUER unit, the marker will not be updated, and will eventually vanish.
 
+>Description: "Show known enemy groups on map"
+
+>Accepted Values = [0 (no), 1 (yes)]
+
+>Default Value = 0
+
+## ace_medical_blood_enabledFor
+Unsure if this does anything, or if its overwritten by CBA Addon Settings. Chooses who should create blood splatters when bleeding due to ACE medical.
+
+>Description: "ACE Blood"
+
+>Accepted Values = [0 (none), 1 (players only), 2 (all)]
+
+>Default Value = 1
+
+## ot_armedres
+Controls whether or not unarmed GUER remembers are counting towards NATO perception of the Resistance's strength, and if unarmed GUER members should count towards capture progress in objectives. This is recommended AGAINST, as unarmed resistance members won't be targeted by NATO, so can be used to exploit capturing objectives. Additionally, it will cause a much more significant NATO retaliation, which can cause large amounts of lag.
+
+>Description: Count Unarmed Resistance Members Towards QRF Missions.(Strongly suggest against.)"
+
+>Accepted Values = [0, 1]
+
+>Default Value = 0
+
+## headlessClient
+Controls whether or not various units should be transferred to a headless client after spawning. This will only affect anything if the server has a headless client to begin with.
+
+>Description: "Headless Client"
+
+>Accepted Values: [0 (disabled), 1 (enabled)]
+
+>Default Value: 0
