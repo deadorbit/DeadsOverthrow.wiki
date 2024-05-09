@@ -17,9 +17,17 @@ The essentials to ACE Medical are as follows:
     * It can put the player in the "fatally wounded state" (The overthrow default)
     * It can be ignored. (In this case the only way for a player to die is by being turned into Swiss Cheese and literally running out of blood, or by entering cardiac arrest.)
 * Assuming the damage is not lethal, it gets added to the limb where it struck, the exact type depending on the damage source. The most important factor to this is the fact the player has a **Pain** value, which is calculated by adding all untreated injuries, and lesser, all treated injuries. If the amount of **Pain** a player is enduring is greater than the arbitrary **Pain Threshold** the player will enter the unconscious state. (It is not possible for a non-lethal damage source to put a player into cardiac arrest or kill the player explicitly).
-*Now to the important Ish bits, while unconscious, if the player is not bleeding they will have a chance to wake up. (I have never had this happened naturally.) But, if they have 
+*Now to the importantish bits, while unconscious, if the player is not bleeding they will have a chance to wake up. (I have never had this happened naturally.) But, if they have **Epinephrine** in their system, they have a high chance to wake up no matter what. (They also bleed out faster, and it increases heart rate, which gives a higher chance of entering cardiac arrest.) If a player has a **Fatal Wound**, they will be unable to wake up until that wound has been treated.
+*Most likely while your unconscious, but maybe also while you have been grated by bullets, you may experience severe blood loss. The main thing this does is increase your heart rate (as does pain) if your heart rate surpasses an arbitrary threshold (somewhere in the low-mid 200's of BPM), you will enter **Cardiac Arrest**
+* Cardiac Arrest **Will Always Kill You After A Set Amount Of Time If Untreated** The only way to prevent this is for your heart rate to fall below another arbitrary threshold (somewhere around 120-140 BPM.) I.e. enough of your wounds need to be treated, and enough blood to be restored, and maybe morphine to be administered. There is no real way for another player to tell if your in the cardiac arrest state (other than currently having an absurd heart rate.)
+* The Ideal outcome for ACE Medical after being "downed" is for the medic or AI to:
+    * Treat any "lethal" injuries
+    * Administer Epinephrine
+    * Keep patching minor wounds with basic bandages till you regain consciousness
+* One important thing to know about ACE Medical is to **NEVER** use multiple morphine injections or epinephrine injections. Either will cause your heart rate to keep slowly creeping towards the cardiac arrest threshold until you die. **They Both Last 15 Minutes** and this is why each player has a "Triage" card, incase you want to mark down when the last injection was.
+    * Epinephrine and Morphine cancel each other out, although I'm unsure what would happen if you tried using 2 morphine doses over 1 epinephrine or such. I'd assume death.
 
-**TLDR: Pain adds up, morphine lets you stay conscious longer but stops Epinephrine. Epinephrine brings you back to life if you do go down. Only ever use one in a 15 minute duration. PAK and Surgical Kits are the only immediate ways to remove injuries. (Surgical Kits are needed to instantly remove larger injuries.) Blood loss and pain are what kills you.**
+**TLDR: Pain adds up, morphine lets you stay conscious longer but stops Epinephrine. Epinephrine brings you back to life if you do go down. Only ever use one in a 15 minute duration. PAK and Surgical Kits are the only immediate ways to remove injuries. (Surgical Kits are needed to instantly remove larger injuries.) Blood loss and pain combined are what kills you.**
 
 **Even shorter TDLR: just carry a ton of basic bandages, and keep a few AI Medics in your squad with Epinephrine pens**
 
