@@ -24,6 +24,7 @@ The essentials to ACE Medical are as follows:
     * Treat any "lethal" injuries
     * Administer Epinephrine
     * Keep patching minor wounds with basic bandages till you regain consciousness
+    * Assume if they were in cardiac arrest, they'd probably be dead by dead
 * One important thing to know about ACE Medical is to **NEVER** use multiple morphine injections or epinephrine injections. Either will cause your heart rate to keep slowly creeping towards the cardiac arrest threshold until you die. **They Both Last 15 Minutes** and this is why each player has a "Triage" card, incase you want to mark down when the last injection was.
     * Epinephrine and Morphine cancel each other out, although I'm unsure what would happen if you tried using 2 morphine doses over 1 epinephrine or such. I'd assume death.
 
