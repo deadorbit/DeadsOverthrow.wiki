@@ -50,7 +50,7 @@ Controls restrictions/ requirements for fast travel. Rules for fast travel based
 
 >_Assume the rules of the stricter settings encompass the lesser ones._
 
->_Assume "Vehicle" references the vehicle the player is currently the driver of_
+>_Assume "Vehicle" references the vehicle the player is currently the driver of. Crew refers to all passengers of a vehicle which the player is the driver of._
 
 >_An exception to these rules is with airplanes, which can always be fast traveled in (so they can be teleported to a runway.) Note that attempting to exploit this will most likely end in a fiery death._
 
