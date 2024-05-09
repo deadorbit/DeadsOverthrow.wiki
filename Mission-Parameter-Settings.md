@@ -48,20 +48,25 @@ Default Value = 1
 Description: "Fast Travel (Only with autoload)"
 Controls restrictions/ requirements for fast travel. Rules for fast travel based off setting are as follows:
 
->_Assume the rules of the stricter settings encompass the lesser ones._
-
 >_Assume "Vehicle" references the vehicle the player is currently the driver of. Crew refers to all passengers of a vehicle which the player is the driver of._
 
 >_An exception to these rules is with airplanes, which can always be fast traveled in (so they can be teleported to a runway.) Note that attempting to exploit this will most likely end in a fiery death._
 
-### Open Setting:
-* The player and crew (if in a vehicle) must not be holding a weapon
-* The player must have a map in their inventory
-* The player, vehicle, and all crew must not be wanted
-* The player must not be holding a tow rope, or their vehicle must not be attached to a tow rope.
-* The player must not have any drugs in their inventory or vehicle cargo
+### Open
+* The player and crew must not be holding a weapon.
+* The player must have a map in their inventory.
+* The player, vehicle, and crew must not be wanted.
+* The player must not be holding a tow rope, or the vehicle must not be attached to a tow rope.
+* The player must not have any drugs in their inventory.
+* The vehicle must not have any cargo in its inventory, or any ACE cargo loaded.
+* The vehicle must not be a military vehicle.
 
-**NOTE:** playing on open is not recommended, as it can be used to easily break the in-game economy.
+### Restricted
+* Players can only fast travel on foot
+* Same rules from above "Open" apply
+
+### Disabled
+* Players are completely unable to fast travel
 
 Accepted Values = [0 (open), 1 (restricted), 2 (disabled)]
 
