@@ -7,4 +7,4 @@ The mod hopes to focus on slower, economic gameplay, and includes a wide variety
 
 ## Table of Contents
 * [How to Properly Set Up and Play Dead's Overthrow](https://github.com/deadorbit/DeadsOverthrow/wiki/Setting-Up-The-Mod)
-* [Mission Parmeter Settings]()
+* [Mission Parmeter Settings](https://github.com/deadorbit/DeadsOverthrow/wiki/Mission-Parameter-Settings)
