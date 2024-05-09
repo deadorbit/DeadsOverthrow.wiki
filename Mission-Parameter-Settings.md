@@ -39,6 +39,30 @@ Description: "Game difficulty (Only with autoload)"
 
 Accepted Values = [0 (easy),1 (normal), 2 (hard)]
 
+Default Value = 1
+
 ## ot_start_fasttravel
+
+Description: "Fast Travel (Only with autoload)"
+Controls restrictions/ requirements for fast travel. Rules for fast travel based off setting are as follows:
+
+>_Assume the rules of the stricter settings encompass the lesser ones._
+
+>_Assume "Vehicle" references the vehicle the player is currently the driver of_
+
+>_An exception to these rules is with airplanes, which can always fast travel (so they can be teleported to a runway.) Note that attempting to exploit this will almost always end in a firey death._
+
+### Open:
+* The player and crew (if in a vehicle) must not be holding a weapon
+* The player must have a map in their inventory
+* The player, vehicle, and all crew must not be wanted
+* The player must not be holding a tow rope, or their vehicle must not be attached to a tow rope.
+* The player must not have any drugs in their inventory or vehicle cargo
+
+**NOTE:** playing on open is not recommended, as it can be used to easily break the in-game economy.
+
+Accepted Values = [0 (open), 1 (restricted), 2 (disabled)]
+
+Default Value = 1
 
 ## ot_start_popModifier
