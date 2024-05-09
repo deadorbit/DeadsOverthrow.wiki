@@ -94,7 +94,7 @@ Where Fast_Travel_Rate = 100$ on Easy, 250$ on Normal, and 500$ on Hard.
 
 >Description: "Fast Travel (Only with autoload)"
 
->Accepted Values = [0 (open), 1 (restricted), 2 (disabled)]
+>Accepted Values: [0 (open), 1 (restricted), 2 (disabled)]
 
 >Default Value = 1
 
@@ -103,7 +103,7 @@ Affects the percentage of a town's population that is spawned as an actual entit
 
 >Description: "Population Modifier (Only with autoload)"
 
->Accepted Values = [0 (low), 1 (medium), 2 (high)]
+>Accepted Values: [0 (low), 1 (medium), 2 (high)]
 
 >Default Value = 0
 
@@ -112,7 +112,7 @@ Controls whether tutorial is completable or not for the first-time players join 
 
 >Description: "Tutorial Rules (Only with autoload)"
 
->Accepted Values = [0 (skip), 1 (skip, items), 2 (allow)]
+>Accepted Values: [0 (skip), 1 (skip, items), 2 (allow)]
 
 >Default Value = 2
 
@@ -120,7 +120,7 @@ Controls whether tutorial is completable or not for the first-time players join 
 
 >Description: "Show Player Markers on HUD"
 
->Accepted Values = [0 (no), 1 (yes)]
+>Accepted Values: [0 (no), 1 (yes)]
 
 >Default Value = 1
 
@@ -129,7 +129,7 @@ Shows BLUFOR and OPFOR squad positions on the map, designed to be a "fairer" imp
 
 >Description: "Show known enemy groups on map"
 
->Accepted Values = [0 (no), 1 (yes)]
+>Accepted Values: [0 (no), 1 (yes)]
 
 >Default Value = 0
 
@@ -138,7 +138,7 @@ Unsure if this does anything, or if its overwritten by CBA Addon Settings. Choos
 
 >Description: "ACE Blood"
 
->Accepted Values = [0 (none), 1 (players only), 2 (all)]
+>Accepted Values: [0 (none), 1 (players only), 2 (all)]
 
 >Default Value = 1
 
@@ -147,7 +147,7 @@ Controls whether or not unarmed GUER remembers are counting towards NATO percept
 
 >Description: Count Unarmed Resistance Members Towards QRF Missions.(Strongly suggest against.)"
 
->Accepted Values = [0, 1]
+>Accepted Values: [0, 1]
 
 >Default Value = 0
 
@@ -159,3 +159,28 @@ Controls whether or not various units should be transferred to a headless client
 >Accepted Values: [0 (disabled), 1 (enabled)]
 
 >Default Value: 0
+
+## IDAPAirdrops
+Controls whether IDAP airdrops can spawn after the server has been running for so long. They will always be spawned a significant distance away from players, and their vague location will show up as a purple circle on each player's map. The airdrop is a UNE ammo net containing various legal goods, primarily medical and other sellable items.
+
+>Description: "Random IDAP Airdrops"
+
+>Acceptable Values: [0 (disabled), 1 (enabled)]
+
+>Default Value: = 1
+
+## IncreasedPlayerDamage
+Confusingly named, reduces the damage player takes. But not really. The way it actually functions is somewhat convoluted due to the enigma that is Ace Medical. The simplest explanation is it increases the amount of damage a player can take before passing out, assuming the damage is non-fatal. Effectively, increases the chance of the player to survive getting hit in medium and long-range gun fights.
+
+For more info see my horrible [Ace Medical Explanation](aa)
+
+>Description: "Increased Damage Threshold (Survivability) for Players"
+
+>Accepted Values: [0 (1x), 2 (2x), 4 (4x)]
+
+>Default Value = 1
+
+
+
+
+
