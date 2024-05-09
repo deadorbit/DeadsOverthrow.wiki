@@ -17,14 +17,12 @@ The essentials to ACE Medical are as follows:
     * It can put the player in the "fatally wounded state" (The overthrow default)
     * It can be ignored. (In this case the only way for a player to die is by being turned into Swiss Cheese and literally running out of blood, or by entering cardiac arrest.)
 * Assuming the damage is not lethal, it gets added to the limb where it struck, the exact type depending on the damage source. The most important factor to this is the fact the player has a **Pain** value, which is calculated by adding all untreated injuries, and lesser, all treated injuries. If the amount of **Pain** a player is enduring is greater than the arbitrary **Pain Threshold** the player will enter the unconscious state. (It is not possible for a non-lethal damage source to put a player into cardiac arrest or kill the player explicitly).
-*Now to the important Ish bits, while unconscious, if the player is not bleeding they will have a chance to wake up. (I have never had this happened naturally)
+*Now to the important Ish bits, while unconscious, if the player is not bleeding they will have a chance to wake up. (I have never had this happened naturally.) But, if they have 
 
-**TLDR: Pain adds up, morphine lets you stay conscious longer but stops endosine. Endosine brings you back to life if you do go down. Only ever use one. PAK and Surgical Kits are the only immediate ways to remove injuries. (Surgical Kits are needed to instantly remove larger injuries.)** 
+**TLDR: Pain adds up, morphine lets you stay conscious longer but stops Epinephrine. Epinephrine brings you back to life if you do go down. Only ever use one in a 15 minute duration. PAK and Surgical Kits are the only immediate ways to remove injuries. (Surgical Kits are needed to instantly remove larger injuries.) Blood loss and pain are what kills you.**
+
+**Even shorter TDLR: just carry a ton of basic bandages, and keep a few AI Medics in your squad with Epinephrine pens**
 
 # Injuries
-This can get very complex, and you really don't need to know that much to effectively use Ace Medical. The quickest explanation I can give: you use different bandages for different injuries. Using the correct type lowers the pain the treated injury gives and reduces the chance of it "reopening." An injury **Reopens** when another damage source occurs on the same limb, it causes the old injury to go up a rank and become its untreated form. Ex: A bandanged small cut will become an open medium cut.
-
-
-
-TLDR: Pain adds up, morphine lets you stay conscious longer but stops endosine. Endosine brings you back to life if you do go down. You only really need to 
+This can get very complex, and you really don't need to know that much to effectively use Ace Medical. The quickest explanation I can give: you use different bandages for different injuries. Using the correct type lowers the pain the treated injury gives and reduces the chance of it "reopening." An injury **Reopens** when another damage source occurs on the same limb, it causes the old injury to go up a rank and become its untreated form. Ex: A bandaged small cut will become an open medium cut. Your best off just spamming basic bandages 9/10 times (they also take the shortest time to be applied.) Alternative, Quik Clot bandages are the Ultra Ball of bandages, there rarer to come buy but basically heal everything well.
 
