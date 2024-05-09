@@ -23,6 +23,8 @@
 
 # Parameter Information
 
+>These settings are identical to the ones found in the Start Game UI, in fact changing those settings will overwrite the mission parameter file where appropriate.
+
 ## ot_start_autoload
 Controls whether or not a new game will be started automatically, skipping over the main menu. If enabled and there is no current persistent save on the server profile, a new game will be started using the other parameter settings. If set as 0, the main menu will be shown to the "bigboss" player as normal.
 
