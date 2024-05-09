@@ -172,13 +172,22 @@ Controls whether IDAP airdrops can spawn after the server has been running for s
 ## IncreasedPlayerDamage
 Confusingly named, reduces the damage player takes. But not really. The way it actually functions is somewhat convoluted due to the enigma that is Ace Medical. The simplest explanation is it increases the amount of damage a player can take before passing out, assuming the damage is non-fatal. Effectively, increases the chance of the player to survive getting hit in medium and long-range gun fights.
 
-For more info see my horrible [Ace Medical Explanation](aa)
+For more info see my horrible [Ace Medical Explanation](https://github.com/deadorbit/DeadsOverthrow/wiki/Ace-Medical-for-Laymen)
 
 >Description: "Increased Damage Threshold (Survivability) for Players"
 
 >Accepted Values: [0 (1x), 2 (2x), 4 (4x)]
 
 >Default Value = 1
+
+## AutoDespawnBodies
+Self explanatory. Dead bodies are a major source of lag and will otherwise only be automatically de-spawned if they are fully looted.
+
+>Description: "Auto-despawn body time (Minutes, only with autoload)"
+
+>Accepted Values: [0 (never), 1 (15), 2 (60)]
+
+>Default Value: 2
 
 
 
