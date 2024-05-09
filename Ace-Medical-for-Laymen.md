@@ -21,10 +21,10 @@ The essentials to ACE Medical are as follows:
 *Most likely while your unconscious, but maybe also while you have been grated by bullets, you may experience severe blood loss. The main thing this does is increase your heart rate (as does pain) if your heart rate surpasses an arbitrary threshold (somewhere in the low-mid 200's of BPM), you will enter **Cardiac Arrest**
 * Cardiac Arrest **Will Always Kill You After A Set Amount Of Time If Untreated** The only way to prevent this is for your heart rate to fall below another arbitrary threshold (somewhere around 120-140 BPM.) I.e. enough of your wounds need to be treated, and enough blood to be restored, and maybe morphine to be administered. There is no real way for another player to tell if your in the cardiac arrest state (other than currently having an absurd heart rate.)
 * The Ideal outcome for ACE Medical after being "downed" is for the medic or AI to:
-    * Treat any "lethal" injuries
-    * Administer Epinephrine
-    * Keep patching minor wounds with basic bandages till you regain consciousness
-    * Assume if they were in cardiac arrest, they'd probably be dead by dead
+    * Treat any "lethal" injuries.
+    * Administer Epinephrine.
+    * Keep patching minor wounds with basic bandages till you regain consciousness.
+    * Assume if they were in cardiac arrest, they'd probably be dead by now.
 * One important thing to know about ACE Medical is to **NEVER** use multiple morphine injections or epinephrine injections. Either will cause your heart rate to keep slowly creeping towards the cardiac arrest threshold until you die. **They Both Last 15 Minutes** and this is why each player has a "Triage" card, incase you want to mark down when the last injection was.
     * Epinephrine and Morphine cancel each other out, although I'm unsure what would happen if you tried using 2 morphine doses over 1 epinephrine or such. I'd assume death.
 
