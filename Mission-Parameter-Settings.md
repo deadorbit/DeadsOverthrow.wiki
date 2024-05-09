@@ -50,9 +50,9 @@ Controls restrictions/ requirements for fast travel. Rules for fast travel based
 
 >_Assume "Vehicle" references the vehicle the player is currently the driver of_
 
->_An exception to these rules is with airplanes, which can always fast travel (so they can be teleported to a runway.) Note that attempting to exploit this will almost always end in a firey death._
+>_An exception to these rules is with airplanes, which can always be fast traveled in (so they can be teleported to a runway.) Note that attempting to exploit this will most likely end in a fiery death._
 
-### Open:
+### Open Setting:
 * The player and crew (if in a vehicle) must not be holding a weapon
 * The player must have a map in their inventory
 * The player, vehicle, and all crew must not be wanted
