@@ -176,7 +176,7 @@ For more info see my horrible [Ace Medical Explanation](https://github.com/deado
 
 >Description: "Increased Damage Threshold (Survivability) for Players"
 
->Accepted Values: [0 (1x), 2 (2x), 4 (4x)]
+>Accepted Values: [1 (1x), 2 (2x), 4 (4x)]
 
 >Default Value = 1
 
